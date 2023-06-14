@@ -61,11 +61,23 @@ module.exports = {
             transform: "translateX(30px)",
           },
         },
+        bounce: {
+          "0%": {
+            transform: "translateY(0px)",
+          },
+          "50%": {
+            transform: "translateY(-8px)",
+          },
+          "100%": {
+            transform: "translateY(0px)",
+          },
+        },
       },
       animation: {
         "slide-up": "slideUp 1s",
         "slide-in": "slideIn 2s ease-in-out",
-        "slide-out": "slideOut 2s ease-in-out",
+        "slide-out": "slideOut 2s duration-1000 ease-in-out",
+        bounce: "bounce 1.5s ease-in-out infinite",
       },
       transitionDuration: {
         2000: "2000ms",

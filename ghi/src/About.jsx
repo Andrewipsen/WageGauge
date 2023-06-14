@@ -1,11 +1,12 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
 import Footer from "./components/Footer";
+import BigWageLogo from "./components/WageGaugeBig";
 
 export default function About() {
   return (
     <>
-      <div className="grid mb-8 shadow-sm md:mb-12 md:grid-cols-2">
+      <div className="grid mb-8 shadow-sm md:mb-12 md:grid-cols-3">
         {/* Mo */}
         <figure className="flex flex-col items-center justify-center p-8 text-center bg-white dark:bg-moredark">
           <div className="bg-white rounded-large shadow-lg dark:bg-darkblue">
@@ -42,6 +43,9 @@ export default function About() {
             </div>
           </div>
         </figure>
+        <div className="flex flex-col items-center justify-center p-8 text-center bg-white dark:bg-moredark">
+          <BigWageLogo />
+        </div>
         {/* James */}
         <figure className="flex flex-col items-center justify-center p-8 text-center bg-white dark:bg-moredark">
           <div className="max-w- bg-white rounded-large shadow-lg dark:bg-darkblue">
@@ -114,6 +118,7 @@ export default function About() {
             </div>
           </div>
         </figure>
+        <div className="flex flex-col items-center justify-center p-8 text-center bg-white dark:bg-moredark"></div>
         {/* Andrew */}
         <figure className="flex flex-col items-center justify-center p-8 text-center bg-white dark:bg-moredark">
           <div className="max-w- bg-white rounded-large shadow-lg dark:bg-darkblue">
