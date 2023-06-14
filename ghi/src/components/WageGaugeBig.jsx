@@ -38,7 +38,7 @@ function BigWageLogo() {
           <img className="logolayermax" src={max} />
           <img
             src={gauge}
-            className={`logogauge ${rotate ? "logorotate" : ""}`}
+            className={`logogauge ${rotate ? "biglogorotate" : ""}`}
           />
         </div>
       </div>
