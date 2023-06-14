@@ -8,6 +8,7 @@ import PokemonGrabber from "./features/pokemon/Pokemon";
 import circleRight from "./img/circleright.svg";
 import user from "./img/userCircle.svg";
 import chart from "./img/chart.svg";
+import WageLogo from "./components/WageGauge";
 
 const CompanyDetail = () => {
   const company = useSelector((state) => state.companyFilter.company);
@@ -162,16 +163,19 @@ const CompanyDetail = () => {
               {isFigureOpen ? (
                 ""
               ) : (
-                <>
+                <div className="flex flex-row">
                   <img
                     alt="chart"
                     src={chart}
                     className="w-[25px] opacity-50 mx-2 rotate-90 -scale-100"
                   />
-                  <p className="text-2xl m-4 p-4 bg-slate-100 font-semibold rounded">
+                  <div className="text-2xl m-4 p-4 bg-slate-100 font-semibold rounded">
                     Click a position to populate this figure!
-                  </p>
-                </>
+                  </div>
+                  <div className="items-center pt-2 ">
+                    <WageLogo className="my-auto" />
+                  </div>
+                </div>
               )}
             </div>
           )}

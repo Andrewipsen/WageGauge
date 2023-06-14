@@ -1,24 +1,110 @@
 .App {
-	text-align: center;
+  text-align: center;
 }
 
 .App-header {
-	background-color: #282c34;
-	min-height: 100vh;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
-	font-size: calc(10px + 2vmin);
-	color: white;
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
 }
 
 .dash-buttons {
-	border-radius: 9999px;
-	padding-top: 3px;
-	padding-bottom: 3px;
-	padding-left: 5px;
-	padding-right: 5px;
-	font-size: 1.25rem;
-	font-weight: 700;
+  border-radius: 9999px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 5px;
+  padding-right: 5px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.logobigcanvas {
+  width: 180px;
+  position: relative;
+  z-index: 0;
+}
+
+.logosmallcanvas {
+  width: 80px;
+  position: relative;
+  z-index: 0;
+}
+
+.logolayerinit {
+  position: absolute;
+  z-index: 1;
+}
+.logolayermid {
+  position: absolute;
+  z-index: 2;
+}
+.logolayermax {
+  position: absolute;
+  z-index: 3;
+}
+.logogauge {
+  position: absolute;
+  z-index: 4;
+}
+
+.logorotate {
+  transform-origin: 53px 58px;
+  animation: 3.5s linear infinite normal gauge_rotate;
+}
+
+.logobounce {
+  animation: 1s linear infinite ease-in-out gauge_bounce;
+}
+
+@keyframes gauge_bounce {
+  0% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(30deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes gauge_rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(37deg);
+  }
+  25% {
+    transform: rotate(33deg);
+  }
+  26% {
+    transform: rotate(38deg);
+  }
+  43% {
+    transform: rotate(88deg);
+  }
+  48% {
+    transform: rotate(83deg);
+  }
+  49% {
+    transform: rotate(88deg);
+  }
+  70% {
+    transform: rotate(135deg);
+  }
+  75% {
+    transform: rotate(128deg);
+  }
+  76% {
+    transform: rotate(135deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
 }
