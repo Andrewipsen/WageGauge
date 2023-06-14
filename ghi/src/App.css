@@ -57,6 +57,11 @@
   animation: 3.5s linear infinite normal gauge_rotate;
 }
 
+.biglogorotate {
+  transform-origin: 119px 130px;
+  animation: 3.5s linear infinite normal gauge_rotate;
+}
+
 .logobounce {
   animation: 1s linear infinite ease-in-out gauge_bounce;
 }
